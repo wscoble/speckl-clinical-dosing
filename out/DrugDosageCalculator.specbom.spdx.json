@@ -1,0 +1,162 @@
+{
+  "@context": [
+    "https://spdx.github.io/spdx-v3/spdx-context.jsonld",
+    {
+      "speckl": "https://speckl.scoble.me/ns/v0.2#"
+    }
+  ],
+  "@type": "spdx:Document",
+  "spdx": {
+    "@id": "spdx:DrugDosageCalculator",
+    "@type": "spdx:Snippet",
+    "name": "DrugDosageCalculator",
+    "spdxVersion": "3.0.1",
+    "dataLicense": "CC0-1.0",
+    "creationInfo": {
+      "created": "2026-07-07T21:48:01.810Z",
+      "createdBy": [
+        "Organization: Speckl",
+        "tool: speckl-compile-0.2.0"
+      ]
+    },
+    "annotations": [
+      {
+        "@type": "spdx:Annotation",
+        "annotationType": "spdx:REVIEW",
+        "annotator": {
+          "@type": "spdx:Tool",
+          "name": "speckl-compile"
+        },
+        "timestamp": "2026-07-07T21:48:01.811Z",
+        "comment": "Review type: manual"
+      }
+    ]
+  },
+  "builtBy": [],
+  "relationships": [
+    {
+      "from": {
+        "@id": "spdx:DrugDosageCalculator"
+      },
+      "to": {
+        "@id": "spdx:requirement:SYS-REQ-042"
+      },
+      "relationshipType": "speckl:satisfies"
+    },
+    {
+      "from": {
+        "@id": "spdx:DrugDosageCalculator"
+      },
+      "to": {
+        "@id": "spdx:requirement:SYS-REQ-043"
+      },
+      "relationshipType": "speckl:satisfies",
+      "additionalProperties": [
+        {
+          "name": "speckl:clause",
+          "value": "5.2.1"
+        }
+      ]
+    },
+    {
+      "from": {
+        "@id": "spdx:DrugDosageCalculator"
+      },
+      "to": {
+        "@id": "spdx:requirement:FDA-820-30"
+      },
+      "relationshipType": "speckl:satisfies",
+      "additionalProperties": [
+        {
+          "name": "speckl:clause",
+          "value": "d"
+        }
+      ]
+    },
+    {
+      "from": {
+        "@id": "spdx:DrugDosageCalculator"
+      },
+      "to": {
+        "@id": "spdx:requirement:IEC-62304-Annex-3"
+      },
+      "relationshipType": "speckl:satisfies"
+    },
+    {
+      "from": {
+        "@id": "spdx:DrugDosageCalculator"
+      },
+      "to": {
+        "@id": "spdx:agent:Dr. Sarah Chen"
+      },
+      "relationshipType": "spdx:wasAttributedTo"
+    },
+    {
+      "from": {
+        "@id": "spdx:DrugDosageCalculator"
+      },
+      "to": {
+        "@id": "spdx:source:architecture_review:AR-2024-0315"
+      },
+      "relationshipType": "spdx:wasInformedBy"
+    },
+    {
+      "from": {
+        "@id": "spdx:DrugDosageCalculator"
+      },
+      "to": {
+        "@id": "spdx:source:meeting:zoom://2024-03-10/medical-device-wg"
+      },
+      "relationshipType": "spdx:wasInformedBy"
+    },
+    {
+      "from": {
+        "@id": "spdx:DrugDosageCalculator"
+      },
+      "to": {
+        "@id": "spdx:speck:InfusionPumpController"
+      },
+      "relationshipType": "spdx:derivesFrom"
+    }
+  ],
+  "elements": [
+    {
+      "@type": "spdx:Requirement",
+      "@id": "spdx:requirement:SYS-REQ-042",
+      "name": "SYS-REQ-042"
+    },
+    {
+      "@type": "spdx:Requirement",
+      "@id": "spdx:requirement:SYS-REQ-043",
+      "name": "SYS-REQ-043"
+    },
+    {
+      "@type": "spdx:Requirement",
+      "@id": "spdx:requirement:FDA-820-30",
+      "name": "FDA-820-30"
+    },
+    {
+      "@type": "spdx:Requirement",
+      "@id": "spdx:requirement:IEC-62304-Annex-3",
+      "name": "IEC-62304-Annex-3"
+    },
+    {
+      "@type": "spdx:Person",
+      "@id": "spdx:agent:Dr. Sarah Chen",
+      "name": "Dr. Sarah Chen",
+      "email": "s.chen@meddevice.example"
+    },
+    {
+      "@type": "spdx:Activity",
+      "@id": "spdx:source:architecture_review:AR-2024-0315",
+      "name": "architecture_review - AR-2024-0315",
+      "type": "architecture_review"
+    },
+    {
+      "@type": "spdx:Activity",
+      "@id": "spdx:source:meeting:zoom://2024-03-10/medical-device-wg",
+      "name": "meeting - zoom://2024-03-10/medical-device-wg",
+      "type": "meeting"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "components": [],
+  "metadata": {
+    "tools": [],
+    "component": {
+      "type": "application",
+      "name": "DrugDosageCalculator",
+      "version": "0.2.0",
+      "properties": [
+        {
+          "name": "speckl:satisfies",
+          "value": "SYS-REQ-042"
+        },
+        {
+          "name": "speckl:satisfies",
+          "value": "SYS-REQ-043 clause 5.2.1"
+        },
+        {
+          "name": "speckl:satisfies",
+          "value": "FDA-820-30 clause d"
+        },
+        {
+          "name": "speckl:satisfies",
+          "value": "IEC-62304-Annex-3"
+        },
+        {
+          "name": "speckl:derivesFrom",
+          "value": "InfusionPumpController"
+        }
+      ]
+    }
+  },
+  "annotations": [
+    {
+      "subject": "speck:DrugDosageCalculator",
+      "annotations": [
+        {
+          "type": "tag",
+          "value": "provenanceType",
+          "text": "author"
+        }
+      ],
+      "author": {
+        "name": "Dr. Sarah Chen",
+        "email": "s.chen@meddevice.example"
+      },
+      "timestamp": "2026-07-07T21:48:01.808Z"
+    },
+    {
+      "subject": "speck:DrugDosageCalculator",
+      "annotations": [
+        {
+          "type": "tag",
+          "value": "provenanceType",
+          "text": "source"
+        }
+      ],
+      "author": {
+        "name": "Speckl Compiler",
+        "email": "compiler@speckl.scoble.me"
+      },
+      "timestamp": "2026-07-07T21:48:01.808Z"
+    },
+    {
+      "subject": "speck:DrugDosageCalculator",
+      "annotations": [
+        {
+          "type": "tag",
+          "value": "provenanceType",
+          "text": "source"
+        }
+      ],
+      "author": {
+        "name": "Speckl Compiler",
+        "email": "compiler@speckl.scoble.me"
+      },
+      "timestamp": "2026-07-07T21:48:01.809Z"
+    },
+    {
+      "subject": "speck:DrugDosageCalculator",
+      "annotations": [
+        {
+          "type": "tag",
+          "value": "reviewType",
+          "text": "manual"
+        }
+      ],
+      "author": {
+        "name": "Speckl Compiler",
+        "email": "compiler@speckl.scoble.me"
+      },
+      "timestamp": "2026-07-07T21:48:01.809Z"
+    }
+  ]
+}

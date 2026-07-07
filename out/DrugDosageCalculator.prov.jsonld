@@ -1,0 +1,78 @@
+{
+  "@context": {
+    "prov": "http://www.w3.org/ns/prov#",
+    "speckl": "https://speckl.scoble.me/ns/v0.2#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#"
+  },
+  "@graph": [
+    {
+      "@type": "prov:Entity",
+      "@id": "speck:DrugDosageCalculator",
+      "prov:qualifiedGeneration": {
+        "@type": "prov:Generation",
+        "prov:activity": {
+          "@type": "prov:Activity",
+          "prov:startTime": "2026-07-07T21:48:01.753Z"
+        }
+      },
+      "rdfs:label": "DrugDosageCalculator",
+      "speckl:satisfies": {
+        "@id": "requirement:SYS-REQ-042"
+      },
+      "prov:wasAttributedTo": {
+        "@id": "agent:Dr. Sarah Chen"
+      },
+      "prov:wasInformedBy": {
+        "@id": "source:architecture_review:AR-2024-0315"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "speck:InfusionPumpController"
+      },
+      "rdfs:comment": "decomposition of dosing logic"
+    },
+    {
+      "@type": "prov:Entity",
+      "@id": "requirement:SYS-REQ-042",
+      "rdfs:label": "SYS-REQ-042"
+    },
+    {
+      "@type": "prov:Entity",
+      "@id": "requirement:SYS-REQ-043",
+      "rdfs:label": "SYS-REQ-043",
+      "speckl:clause": "5.2.1"
+    },
+    {
+      "@type": "prov:Entity",
+      "@id": "requirement:FDA-820-30",
+      "rdfs:label": "FDA-820-30",
+      "speckl:clause": "d"
+    },
+    {
+      "@type": "prov:Entity",
+      "@id": "requirement:IEC-62304-Annex-3",
+      "rdfs:label": "IEC-62304-Annex-3"
+    },
+    {
+      "@type": "prov:Agent",
+      "@id": "agent:Dr. Sarah Chen",
+      "rdfs:label": "Dr. Sarah Chen",
+      "foaf:email": "s.chen@meddevice.example"
+    },
+    {
+      "@type": "prov:Activity",
+      "@id": "source:architecture_review:AR-2024-0315",
+      "prov:type": "architecture_review",
+      "rdfs:label": "architecture_review - AR-2024-0315"
+    },
+    {
+      "@type": "prov:Activity",
+      "@id": "source:meeting:zoom://2024-03-10/medical-device-wg",
+      "prov:type": "meeting",
+      "rdfs:label": "meeting - zoom://2024-03-10/medical-device-wg"
+    },
+    {
+      "@type": "prov:Entity",
+      "@id": "speck:InfusionPumpController"
+    }
+  ]
+}
